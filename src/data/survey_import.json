@@ -1,0 +1,126 @@
+{
+  "questions": [
+    {
+      "id": "q_age",
+      "question": "What is your age group?",
+      "options": [
+        {
+          "text": "-18",
+          "nextQuestion": "q_smoking_18"
+        },
+        {
+          "text": "18-29",
+          "nextQuestion": "q_smoking_18_29"
+        },
+        {
+          "text": "29-45",
+          "nextQuestion": "q_smoking_29_45"
+        },
+        {
+          "text": "Age > 45",
+          "nextQuestion": "q_smoking_45_plus"
+        }
+      ]
+    },
+    {
+      "id": "q_smoking_18",
+      "question": "Do you smoke?",
+      "options": [
+        {
+          "text": "Yes",
+          "nextQuestion": "q_pores_18_yes"
+        },
+        {
+          "text": "No",
+          "nextQuestion": "q_pores_18_no"
+        }
+      ]
+    },
+    {
+      "id": "q_pores_18_yes",
+      "question": "Do you have enlarged pores?",
+      "options": [
+        {
+          "text": "Yes",
+          "nextQuestion": "q_climate_18_yes_yes"
+        },
+        {
+          "text": "No",
+          "nextQuestion": "q_texture_18_yes_no"
+        }
+      ]
+    },
+    {
+      "id": "q_climate_18_yes_yes",
+      "question": "What type of climate do you live in?",
+      "options": [
+        {
+          "text": "Humid",
+          "nextQuestion": "q_lifestyle_18_yes_yes_humid"
+        },
+        {
+          "text": "Sunny",
+          "nextQuestion": "q_lifestyle_18_yes_yes_sunny"
+        },
+        {
+          "text": "Hot",
+          "nextQuestion": "q_lifestyle_18_yes_yes_hot"
+        }
+      ]
+    },
+    {
+      "id": "q_lifestyle_18_yes_yes_humid",
+      "question": "What is your lifestyle like?",
+      "options": [
+        {
+          "text": "Stress/Anxiety",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        },
+        {
+          "text": "Poor hygiene",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        },
+        {
+          "text": "Balanced lifestyle",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        }
+      ]
+    },
+    {
+      "id": "q_lifestyle_18_yes_yes_sunny",
+      "question": "What is your lifestyle like?",
+      "options": [
+        {
+          "text": "Stress/Anxiety",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        },
+        {
+          "text": "Poor hygiene",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        },
+        {
+          "text": "Balanced lifestyle",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        }
+      ]
+    },
+    {
+      "id": "q_lifestyle_18_yes_yes_hot",
+      "question": "What is your lifestyle like?",
+      "options": [
+        {
+          "text": "Stress/Anxiety",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        },
+        {
+          "text": "Poor hygiene",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        },
+        {
+          "text": "Balanced lifestyle",
+          "recommendations": ["Seborrheic and acne-prone skin"]
+        }
+      ]
+    }
+  ]
+} 

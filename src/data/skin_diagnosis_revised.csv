@@ -1,0 +1,13 @@
+Age Group,Smoking Status,Enlarged Pores,Skin Texture Abnormalities,Climate,Lifestyle Factors,Skin Diagnosis
+18 years,Yes,Yes,,Humid,Stress/Anxiety,Seborrheic and acne-prone skin
+18 years,Yes,Yes,,Humid,Poor hygiene,Seborrheic and acne-prone skin
+18 years,Yes,Yes,,Humid,Balanced lifestyle,Seborrheic and acne-prone skin
+18 years,No,Yes,,Sunny,Stress/Anxiety,Seborrheic skin
+18-29,Yes,Yes,,Humid,Chronic stress/anxiety,Seborrheic (Oily) Skin
+18-29,No,Yes,,Sunny,Balanced lifestyle,Acne-Prone Oily Skin
+18,Yes,No,Yes,Humid,Stress/Anxiety,Dry and sensitive skin with blemishes
+18,No,No,Yes,Sunny,Poor hygiene,Skin is dry manifests
+29-45,Smoker,Yes,,Humid,Chronic stress/anxiety,Oily Skin (Seborrheic)
+Age > 45,Yes,Yes,,Sunny,Balanced lifestyle,Mature Oily Skin
+29-45,Non-smoker,Normal,Yes,Humid,Chronic stress/anxiety,Dry Skin (Xerosis)
+Age > 45,No,No,,Hot,Balanced lifestyle,Normal Skin 

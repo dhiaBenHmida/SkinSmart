@@ -1,0 +1,44 @@
+<svg version="1.1" id="aiSkinAnalysisLogo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>
+    .landmark { fill: #388E3C; }
+    .mesh-line { stroke: #4CAF50; stroke-width: 0.8; fill: none; opacity: 0.8; }
+    .face-outline { stroke: #4CAF50; stroke-width: 1.5; fill: none; }
+  </style>
+
+  <!-- Complex, irregular face outline using a path -->
+  <path d="M150,20 C210,40 270,90 250,150 C230,210 190,230 150,250 C110,230 70,210 50,150 C30,90 90,40 150,20 Z" class="face-outline" />
+  
+  <!-- Primary landmarks adjusted to the new face outline -->
+  <circle cx="110" cy="100" r="3" class="landmark" />  <!-- left eye -->
+  <circle cx="190" cy="100" r="3" class="landmark" />  <!-- right eye -->
+  <circle cx="150" cy="140" r="3" class="landmark" />  <!-- nose -->
+  <circle cx="120" cy="190" r="3" class="landmark" />  <!-- left mouth corner -->
+  <circle cx="180" cy="190" r="3" class="landmark" />  <!-- right mouth corner -->
+  
+  <!-- Additional landmarks for facemesh details -->
+  <circle cx="130" cy="130" r="2" class="landmark" />
+  <circle cx="170" cy="130" r="2" class="landmark" />
+  <circle cx="130" cy="170" r="2" class="landmark" />
+  <circle cx="170" cy="170" r="2" class="landmark" />
+  
+  <!-- Mesh lines connecting landmarks -->
+  <line x1="110" y1="100" x2="130" y2="130" class="mesh-line" />
+  <line x1="130" y1="130" x2="150" y2="140" class="mesh-line" />
+  <line x1="150" y1="140" x2="170" y2="130" class="mesh-line" />
+  <line x1="170" y1="130" x2="190" y2="100" class="mesh-line" />
+  
+  <line x1="130" y1="130" x2="130" y2="170" class="mesh-line" />
+  <line x1="150" y1="140" x2="150" y2="190" class="mesh-line" />
+  <line x1="170" y1="130" x2="170" y2="170" class="mesh-line" />
+  
+  <line x1="110" y1="100" x2="120" y2="190" class="mesh-line" />
+  <line x1="190" y1="100" x2="180" y2="190" class="mesh-line" />
+  
+  <line x1="120" y1="190" x2="150" y2="140" class="mesh-line" />
+  <line x1="180" y1="190" x2="150" y2="140" class="mesh-line" />
+  
+  <!-- Additional mesh connections for increased complexity -->
+  <line x1="110" y1="100" x2="150" y2="20" class="mesh-line" />
+  <line x1="190" y1="100" x2="150" y2="20" class="mesh-line" />
+  <line x1="150" y1="250" x2="150" y2="140" class="mesh-line" />
+</svg> 

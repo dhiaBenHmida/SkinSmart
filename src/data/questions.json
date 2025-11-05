@@ -1,0 +1,429 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2024-03-20",
+    "description": "Skin care questionnaire flow"
+  },
+  "categories": [
+    {
+      "id": "skin-type",
+      "name": "Skin Type Assessment",
+      "questions": ["q1", "q1_dry", "q1_oily", "q1_combination"]
+    },
+    {
+      "id": "concerns",
+      "name": "Skin Concerns",
+      "questions": ["q2"]
+    },
+    {
+      "id": "routine",
+      "name": "Routine Assessment",
+      "questions": ["q3", "q3_basic", "q3_intermediate", "q3_advanced", "q3_none"]
+    },
+    {
+      "id": "preferences",
+      "name": "Product Preferences",
+      "questions": ["q4", "q5"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "age_group",
+      "question": "What is your age group?",
+      "options": [
+        {
+          "text": "18 years",
+          "nextQuestion": "smoking_status"
+        },
+        {
+          "text": "18-29 years",
+          "nextQuestion": "smoking_status"
+        },
+        {
+          "text": "29-45 years",
+          "nextQuestion": "smoking_status"
+        },
+        {
+          "text": "Over 45 years",
+          "nextQuestion": "smoking_status"
+        }
+      ]
+    },
+    {
+      "id": "smoking_status",
+      "question": "Do you smoke?",
+      "options": [
+        {
+          "text": "Yes",
+          "nextQuestion": "enlarged_pores"
+        },
+        {
+          "text": "No",
+          "nextQuestion": "enlarged_pores"
+        }
+      ]
+    },
+    {
+      "id": "enlarged_pores",
+      "question": "Do you have enlarged pores?",
+      "options": [
+        {
+          "text": "Yes",
+          "nextQuestion": "climate"
+        },
+        {
+          "text": "No",
+          "nextQuestion": "skin_texture"
+        }
+      ]
+    },
+    {
+      "id": "skin_texture",
+      "question": "Do you experience skin texture abnormalities (Roughness/Tightness/Flaking)?",
+      "options": [
+        {
+          "text": "Yes",
+          "nextQuestion": "climate"
+        },
+        {
+          "text": "No",
+          "nextQuestion": "climate"
+        }
+      ]
+    },
+    {
+      "id": "climate",
+      "question": "What type of climate do you live in?",
+      "options": [
+        {
+          "text": "Humid",
+          "nextQuestion": "lifestyle"
+        },
+        {
+          "text": "Sunny",
+          "nextQuestion": "lifestyle"
+        },
+        {
+          "text": "Hot",
+          "nextQuestion": "lifestyle"
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "question": "What best describes your lifestyle?",
+      "options": [
+        {
+          "text": "High stress/anxiety",
+          "nextQuestion": null
+        },
+        {
+          "text": "Poor hygiene and lifestyle habits",
+          "nextQuestion": null
+        },
+        {
+          "text": "Balanced lifestyle",
+          "nextQuestion": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "category": "skin-type",
+      "question": "What is your skin type?",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "options": [
+        {
+          "id": "q1_opt1",
+          "text": "Dry",
+          "nextQuestion": "q1_dry"
+        },
+        {
+          "id": "q1_opt2",
+          "text": "Oily",
+          "nextQuestion": "q1_oily"
+        },
+        {
+          "id": "q1_opt3",
+          "text": "Combination",
+          "nextQuestion": "q1_combination"
+        }
+      ]
+    },
+    {
+      "id": "q1_dry",
+      "category": "skin-type",
+      "question": "What is your main concern with your dry skin?",
+      "position": {
+        "x": 400,
+        "y": 100
+      },
+      "options": [
+        {
+          "id": "q1_dry_opt1",
+          "text": "Flakiness",
+          "recommendations": ["hydrating-cream", "facial-oil"]
+        },
+        {
+          "id": "q1_dry_opt2",
+          "text": "Tightness",
+          "recommendations": ["moisture-serum", "cream-cleanser"]
+        },
+        {
+          "id": "q1_dry_opt3",
+          "text": "Fine lines",
+          "recommendations": ["anti-aging-cream", "hydrating-serum"]
+        }
+      ]
+    },
+    {
+      "id": "q1_oily",
+      "category": "skin-type",
+      "question": "What issues do you face with your oily skin?",
+      "position": {
+        "x": 100,
+        "y": 200
+      },
+      "options": [
+        {
+          "text": "Acne",
+          "recommendations": ["acne-treatment", "oil-free-moisturizer"]
+        },
+        {
+          "text": "Blackheads",
+          "recommendations": ["pore-cleanser", "clay-mask"]
+        },
+        {
+          "text": "Shine control",
+          "recommendations": ["mattifying-cream", "oil-control-toner"]
+        }
+      ]
+    },
+    {
+      "id": "q1_combination",
+      "category": "skin-type",
+      "question": "Which area concerns you the most?",
+      "position": {
+        "x": 400,
+        "y": 200
+      },
+      "options": [
+        {
+          "text": "T-zone oiliness",
+          "recommendations": ["balancing-toner", "dual-action-moisturizer"]
+        },
+        {
+          "text": "Dry cheeks",
+          "recommendations": ["zone-treatment", "hydrating-mist"]
+        },
+        {
+          "text": "Uneven texture",
+          "recommendations": ["exfoliating-treatment", "balancing-serum"]
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "category": "concerns",
+      "question": "What are your main skin concerns?",
+      "position": {
+        "x": 100,
+        "y": 300
+      },
+      "options": [
+        {
+          "text": "Acne",
+          "recommendations": ["acne-treatment", "salicylic-acid"]
+        },
+        {
+          "text": "Aging",
+          "recommendations": ["retinol", "peptide-cream"]
+        },
+        {
+          "text": "Hyperpigmentation",
+          "recommendations": ["vitamin-c", "niacinamide"]
+        },
+        {
+          "text": "Dryness",
+          "recommendations": ["hyaluronic-acid", "ceramide-cream"]
+        },
+        {
+          "text": "Redness",
+          "recommendations": ["centella", "cica-cream"]
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "category": "routine",
+      "question": "How would you describe your current skincare routine?",
+      "position": {
+        "x": 100,
+        "y": 400
+      },
+      "options": [
+        {
+          "text": "Basic",
+          "nextQuestion": "q3_basic"
+        },
+        {
+          "text": "Intermediate",
+          "nextQuestion": "q3_intermediate"
+        },
+        {
+          "text": "Advanced",
+          "nextQuestion": "q3_advanced"
+        },
+        {
+          "text": "None",
+          "nextQuestion": "q3_none"
+        }
+      ]
+    },
+    {
+      "id": "q3_basic",
+      "category": "routine",
+      "question": "Which step would you like to add to your routine?",
+      "position": {
+        "x": 400,
+        "y": 400
+      },
+      "options": [
+        {
+          "text": "Toner",
+          "recommendations": ["gentle-toner", "hydrating-toner"]
+        },
+        {
+          "text": "Serum",
+          "recommendations": ["basic-serum", "multi-vitamin"]
+        },
+        {
+          "text": "Sunscreen",
+          "recommendations": ["daily-spf", "lightweight-sunscreen"]
+        }
+      ]
+    },
+    {
+      "id": "q3_intermediate",
+      "category": "routine",
+      "question": "What additional products are you interested in?",
+      "position": {
+        "x": 100,
+        "y": 500
+      },
+      "options": [
+        {
+          "text": "Chemical Exfoliants",
+          "recommendations": ["aha-bha", "gentle-exfoliant"]
+        },
+        {
+          "text": "Treatment Serums",
+          "recommendations": ["targeted-treatment", "active-serum"]
+        },
+        {
+          "text": "Face Masks",
+          "recommendations": ["weekly-mask", "treatment-mask"]
+        }
+      ]
+    },
+    {
+      "id": "q3_advanced",
+      "category": "routine",
+      "question": "Which advanced treatments would you like to incorporate?",
+      "position": {
+        "x": 400,
+        "y": 500
+      },
+      "options": [
+        {
+          "text": "Retinoids",
+          "recommendations": ["retinol-serum", "advanced-night-cream"]
+        },
+        {
+          "text": "Peptides",
+          "recommendations": ["peptide-complex", "growth-factors"]
+        },
+        {
+          "text": "Antioxidants",
+          "recommendations": ["vitamin-c-complex", "antioxidant-blend"]
+        }
+      ]
+    },
+    {
+      "id": "q3_none",
+      "category": "routine",
+      "question": "Let's start with the basics. What's your primary goal?",
+      "position": {
+        "x": 100,
+        "y": 600
+      },
+      "options": [
+        {
+          "text": "Cleanse and Protect",
+          "recommendations": ["gentle-cleanser", "basic-moisturizer", "sunscreen"]
+        },
+        {
+          "text": "Address Specific Concerns",
+          "nextQuestion": "q2"
+        },
+        {
+          "text": "Build Complete Routine",
+          "recommendations": ["cleanser-set", "starter-kit"]
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "category": "preferences",
+      "question": "What is your budget range for skincare products?",
+      "position": {
+        "x": 100,
+        "y": 700
+      },
+      "options": [
+        {
+          "text": "Budget-friendly",
+          "recommendations": ["affordable-basics"]
+        },
+        {
+          "text": "Mid-range",
+          "recommendations": ["mid-tier-products"]
+        },
+        {
+          "text": "High-end",
+          "recommendations": ["premium-products"]
+        },
+        {
+          "text": "Luxury",
+          "recommendations": ["luxury-brands"]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "category": "preferences",
+      "question": "Do you prefer natural/organic products?",
+      "position": {
+        "x": 400,
+        "y": 700
+      },
+      "options": [
+        {
+          "text": "Yes, exclusively",
+          "recommendations": ["organic-line"]
+        },
+        {
+          "text": "Sometimes",
+          "recommendations": ["mixed-products"]
+        },
+        {
+          "text": "No preference",
+          "recommendations": ["all-products"]
+        }
+      ]
+    }
+  ]
+} 

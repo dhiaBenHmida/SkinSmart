@@ -1,0 +1,305 @@
+{
+  "questions": {
+    "questions": [
+      {
+        "id": "q_age",
+        "question": "What is your age group?",
+        "options": [
+          {
+            "text": "18 years",
+            "nextQuestion": "q_smoking_18",
+            "recommendations": []
+          },
+          {
+            "text": "18-29 years",
+            "nextQuestion": "q_smoking_18_29",
+            "recommendations": []
+          },
+          {
+            "text": "29-45 years",
+            "nextQuestion": "q_smoking_29_45",
+            "recommendations": []
+          },
+          {
+            "text": "Over 45 years",
+            "nextQuestion": "q_smoking_45_plus",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_smoking_18",
+        "question": "Do you smoke?",
+        "options": [
+          {
+            "text": "Yes",
+            "nextQuestion": "q_pores_18_yes",
+            "recommendations": []
+          },
+          {
+            "text": "No",
+            "nextQuestion": "q_pores_18_no",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_pores_18_yes",
+        "question": "Do you have enlarged pores?",
+        "options": [
+          {
+            "text": "Yes",
+            "nextQuestion": "q_climate_18_yes_yes",
+            "recommendations": []
+          },
+          {
+            "text": "No",
+            "nextQuestion": "q_texture_18_yes_no",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_climate_18_yes_yes",
+        "question": "What type of climate do you live in?",
+        "options": [
+          {
+            "text": "Humid",
+            "nextQuestion": "q_lifestyle_18_yes_yes_humid",
+            "recommendations": []
+          },
+          {
+            "text": "Sunny",
+            "nextQuestion": "q_lifestyle_18_yes_yes_sunny",
+            "recommendations": []
+          },
+          {
+            "text": "Hot",
+            "nextQuestion": "q_lifestyle_18_yes_yes_hot",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_yes_humid",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_yes_sunny",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_yes_hot",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Seborrheic and acne-prone skin"]
+          }
+        ]
+      },
+      {
+        "id": "q_texture_18_yes_no",
+        "question": "Do you have skin texture abnormalities (roughness/tightness/flaking)?",
+        "options": [
+          {
+            "text": "Yes",
+            "nextQuestion": "q_climate_18_yes_no_texture",
+            "recommendations": []
+          },
+          {
+            "text": "No",
+            "nextQuestion": "q_climate_18_yes_no_normal",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_climate_18_yes_no_texture",
+        "question": "What type of climate do you live in?",
+        "options": [
+          {
+            "text": "Humid",
+            "nextQuestion": "q_lifestyle_18_yes_no_texture_humid",
+            "recommendations": []
+          },
+          {
+            "text": "Sunny",
+            "nextQuestion": "q_lifestyle_18_yes_no_texture_sunny",
+            "recommendations": []
+          },
+          {
+            "text": "Hot",
+            "nextQuestion": "q_lifestyle_18_yes_no_texture_hot",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_no_texture_humid",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_no_texture_sunny",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_no_texture_hot",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Dry and sensitive skin with blemishes"]
+          }
+        ]
+      },
+      {
+        "id": "q_climate_18_yes_no_normal",
+        "question": "What type of climate do you live in?",
+        "options": [
+          {
+            "text": "Humid",
+            "nextQuestion": "q_lifestyle_18_yes_no_normal_humid",
+            "recommendations": []
+          },
+          {
+            "text": "Sunny",
+            "nextQuestion": "q_lifestyle_18_yes_no_normal_sunny",
+            "recommendations": []
+          },
+          {
+            "text": "Hot",
+            "nextQuestion": "q_lifestyle_18_yes_no_normal_hot",
+            "recommendations": []
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_no_normal_humid",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Normal to combination skin"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Normal to combination skin"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Normal to combination skin"]
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_no_normal_sunny",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Normal to combination skin"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Normal to combination skin"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Normal to combination skin"]
+          }
+        ]
+      },
+      {
+        "id": "q_lifestyle_18_yes_no_normal_hot",
+        "question": "What is your lifestyle like?",
+        "options": [
+          {
+            "text": "Stress/Anxiety",
+            "recommendations": ["Normal to combination skin"]
+          },
+          {
+            "text": "Poor hygiene",
+            "recommendations": ["Normal to combination skin"]
+          },
+          {
+            "text": "Balanced lifestyle",
+            "recommendations": ["Normal to combination skin"]
+          }
+        ]
+      }
+    ]
+  }
+} 

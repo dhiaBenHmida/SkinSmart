@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Face Detection Model</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.20.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/face-detection@1.0.0"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      border: 1px solid #ccc;
+      padding: 20px;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+    button {
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      margin: 10px 2px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    #log {
+      background-color: #f5f5f5;
+      padding: 10px;
+      border-radius: 5px;
+      height: 300px;
+      overflow-y: auto;
+      margin-top: 20px;
+      white-space: pre-wrap;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>Face Detection Model Downloader</h1>
+  <p>This page will help you download the face detection model to your local machine. Click the button below to start the download.</p>
+  
+  <div class="container">
+    <button id="downloadBtn">Download Model</button>
+    <p>Status: <span id="status">Ready</span></p>
+    <div id="log"></div>
+  </div>
+
+  <script>
+    const logElement = document.getElementById('log');
+    const statusElement = document.getElementById('status');
+    const downloadBtn = document.getElementById('downloadBtn');
+
+    function log(message) {
+      logElement.innerHTML += message + '\n';
+      logElement.scrollTop = logElement.scrollHeight;
+    }
+
+    async function downloadModel() {
+      try {
+        downloadBtn.disabled = true;
+        statusElement.textContent = 'Loading TensorFlow.js...';
+        
+        log('Initializing TensorFlow.js...');
+        await tf.ready();
+        log('TensorFlow.js initialized successfully.');
+        
+        statusElement.textContent = 'Loading face detection model...';
+        log('Loading face detection model from TensorFlow Hub...');
+        
+        // Load the model
+        const model = await faceDetection.createDetector(
+          faceDetection.SupportedModels.MediaPipeFaceDetector,
+          {
+            runtime: 'tfjs',
+            modelUrl: 'https://tfhub.dev/mediapipe/tfjs-model/face_detection/short/1'
+          }
+        );
+        
+        log('Model loaded successfully!');
+        statusElement.textContent = 'Model loaded successfully!';
+        
+        // Get the model info
+        const modelInfo = await tf.io.listModels();
+        log('Available models:');
+        log(JSON.stringify(modelInfo, null, 2));
+        
+        // Find the face detection model URL
+        const modelUrl = Object.keys(modelInfo).find(url => 
+          url.includes('face_detection') || url.includes('mediapipe')
+        );
+        
+        if (!modelUrl) {
+          throw new Error('Could not find the face detection model in the model store');
+        }
+        
+        log(`Found model at: ${modelUrl}`);
+        
+        // Save the model to IndexedDB
+        statusElement.textContent = 'Saving model to IndexedDB...';
+        log('Saving model to IndexedDB...');
+        await tf.io.copyModel(modelUrl, 'indexeddb://face-detection-model');
+        log('Model saved to IndexedDB successfully!');
+        
+        // Save the model to downloads
+        statusElement.textContent = 'Preparing model for download...';
+        log('Preparing model for download...');
+        
+        // Save the model to localStorage
+        await tf.io.copyModel('indexeddb://face-detection-model', 'downloads://face-detection-model');
+        log('Model prepared for download successfully!');
+        
+        statusElement.textContent = 'Model downloaded successfully!';
+        log('✅ Model download process completed!');
+        log('The model files should have been downloaded to your downloads folder.');
+        log('Please check your downloads folder for the model files.');
+        log('You should see files like "model.json", "group1-shard1of2.bin", etc.');
+        log('Copy these files to your project\'s "public/models/face_detection" directory.');
+        
+        downloadBtn.disabled = false;
+      } catch (error) {
+        log(`❌ Error: ${error.message}`);
+        console.error('Error downloading model:', error);
+        statusElement.textContent = 'Error downloading model';
+        downloadBtn.disabled = false;
+      }
+    }
+
+    downloadBtn.addEventListener('click', downloadModel);
+  </script>
+</body>
+</html> 

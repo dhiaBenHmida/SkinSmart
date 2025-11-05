@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2024-03-20",
+    "description": "Skincare product catalog"
+  },
+  "categories": [
+    {
+      "id": "cleansers",
+      "name": "Facial Cleansers",
+      "description": "Products for cleansing the skin"
+    },
+    {
+      "id": "moisturizers",
+      "name": "Moisturizers",
+      "description": "Hydrating and nourishing products"
+    },
+    {
+      "id": "serums",
+      "name": "Serums",
+      "description": "Concentrated treatment products"
+    },
+    {
+      "id": "treatments",
+      "name": "Treatments",
+      "description": "Specialized skin treatments"
+    }
+  ],
+  "products": [
+    {
+      "id": "hydrating-cream",
+      "category": "moisturizers",
+      "name": "Hydrating Cream",
+      "description": "Rich moisturizing cream for dry skin",
+      "price": 29.99,
+      "image": "/images/hydrating-cream.jpg",
+      "benefits": [
+        "Deep hydration",
+        "Reduces flakiness",
+        "Improves skin barrier"
+      ],
+      "ingredients": [
+        "Hyaluronic Acid",
+        "Ceramides",
+        "Glycerin"
+      ],
+      "skinTypes": ["dry", "normal", "sensitive"],
+      "size": "50ml",
+      "usage": "Apply morning and night after cleansing"
+    },
+    {
+      "id": "facial-oil",
+      "category": "treatments",
+      "name": "Nourishing Facial Oil",
+      "description": "Luxurious facial oil for deep nourishment",
+      "price": 45.99,
+      "image": "/images/facial-oil.jpg",
+      "benefits": [
+        "Intense nourishment",
+        "Improves elasticity",
+        "Adds radiance"
+      ],
+      "ingredients": [
+        "Jojoba Oil",
+        "Rosehip Oil",
+        "Vitamin E"
+      ],
+      "skinTypes": ["dry", "mature"],
+      "size": "30ml",
+      "usage": "Apply 2-3 drops in the evening"
+    },
+    {
+      "id": "moisture-serum",
+      "name": "Moisture Serum",
+      "description": "Hydrating serum for tight, dry skin",
+      "price": "$39.99",
+      "image": "https://example.com/moisture-serum.jpg"
+    },
+    {
+      "id": "cream-cleanser",
+      "name": "Cream Cleanser",
+      "description": "Gentle cream cleanser for dry skin",
+      "price": "$24.99",
+      "image": "https://example.com/cream-cleanser.jpg"
+    },
+    {
+      "id": "anti-aging-cream",
+      "name": "Anti-Aging Cream",
+      "description": "Anti-aging moisturizer for fine lines",
+      "price": "$49.99",
+      "image": "https://example.com/anti-aging-cream.jpg"
+    },
+    {
+      "id": "hydrating-serum",
+      "name": "Hydrating Serum",
+      "description": "Intensive hydrating serum",
+      "price": "$44.99",
+      "image": "https://example.com/hydrating-serum.jpg"
+    },
+    {
+      "id": "acne-treatment",
+      "name": "Acne Treatment",
+      "description": "Targeted treatment for acne-prone skin",
+      "price": "$19.99",
+      "image": "https://example.com/acne-treatment.jpg"
+    },
+    {
+      "id": "oil-free-moisturizer",
+      "name": "Oil-Free Moisturizer",
+      "description": "Light moisturizer for oily skin",
+      "price": "$27.99",
+      "image": "https://example.com/oil-free-moisturizer.jpg"
+    },
+    {
+      "id": "pore-cleanser",
+      "name": "Pore Cleanser",
+      "description": "Deep pore cleansing solution",
+      "price": "$22.99",
+      "image": "https://example.com/pore-cleanser.jpg"
+    },
+    {
+      "id": "clay-mask",
+      "name": "Clay Mask",
+      "description": "Purifying clay mask for blackheads",
+      "price": "$18.99",
+      "image": "https://example.com/clay-mask.jpg"
+    },
+    {
+      "id": "mattifying-cream",
+      "name": "Mattifying Cream",
+      "description": "Oil-control moisturizer",
+      "price": "$31.99",
+      "image": "https://example.com/mattifying-cream.jpg"
+    },
+    {
+      "id": "oil-control-toner",
+      "name": "Oil Control Toner",
+      "description": "Balancing toner for oily skin",
+      "price": "$21.99",
+      "image": "https://example.com/oil-control-toner.jpg"
+    },
+    {
+      "id": "balancing-toner",
+      "name": "Balancing Toner",
+      "description": "pH balancing toner for combination skin",
+      "price": "$23.99",
+      "image": "https://example.com/balancing-toner.jpg"
+    },
+    {
+      "id": "dual-action-moisturizer",
+      "name": "Dual Action Moisturizer",
+      "description": "Targeted moisturizer for combination skin",
+      "price": "$33.99",
+      "image": "https://example.com/dual-action-moisturizer.jpg"
+    },
+    {
+      "id": "zone-treatment",
+      "name": "Zone Treatment",
+      "description": "Targeted treatment for different skin zones",
+      "price": "$29.99",
+      "image": "https://example.com/zone-treatment.jpg"
+    },
+    {
+      "id": "hydrating-mist",
+      "name": "Hydrating Mist",
+      "description": "Refreshing mist for dry areas",
+      "price": "$19.99",
+      "image": "https://example.com/hydrating-mist.jpg"
+    }
+  ]
+} 

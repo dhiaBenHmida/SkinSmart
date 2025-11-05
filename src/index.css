@@ -1,0 +1,94 @@
+:root {
+  --primary-color: #2E7D32;
+  --secondary-color: #5C6BC0;
+  --background-color: #F5F5F5;
+}
+
+/* Add viewport-related meta tag in HTML */
+@viewport {
+  width: device-width;
+  initial-scale: 1;
+  maximum-scale: 5;
+  minimum-scale: 1;
+}
+
+html {
+  box-sizing: border-box;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  overflow-x: hidden;
+  overflow-y: auto;
+  width: 100%;
+}
+
+/* Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsive touch targets */
+button, 
+a, 
+input[type="button"], 
+input[type="submit"] {
+  touch-action: manipulation;
+}
+
+/* Improve touch target size on mobile */
+@media (max-width: 600px) {
+  button, 
+  a, 
+  input[type="button"], 
+  input[type="submit"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+.product-image-placeholder {
+  background: linear-gradient(45deg, #f3f3f3 25%, #e6e6e6 25%, #e6e6e6 50%, #f3f3f3 50%, #f3f3f3 75%, #e6e6e6 75%, #e6e6e6 100%);
+  background-size: 56.57px 56.57px;
+}
+
+.question-transition-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.question-transition-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
+
+.question-transition-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.question-transition-exit-active {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 300ms, transform 300ms;
+}
+
+/* Product image styling */
+.product-image {
+  object-fit: contain !important;
+  max-height: 100%;
+  max-width: 100%;
+} 
